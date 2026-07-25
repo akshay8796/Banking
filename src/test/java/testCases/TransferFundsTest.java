@@ -12,7 +12,7 @@ import utilities.ExcelUtility;
 
 public class TransferFundsTest extends BaseClassTest {
 
-    @Test
+	@Test(description = "BANK_10: Verify Transfer Funds Transaction Flow")
     public void testTransferTransactionFlow() throws IOException {
         
         // ==========================================
