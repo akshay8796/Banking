@@ -38,22 +38,28 @@ public class BaseClassTest {
         
         if(browserName.toLowerCase().contains("chrome")) {
             ChromeOptions options = new ChromeOptions();
-            WebDriverManager.chromedriver().setup();  
+            
             driver = new ChromeDriver(options);
        
         }
         else if(browserName.equalsIgnoreCase("edge")) {
-             WebDriverManager.edgedriver().setup();
+            
              driver = new EdgeDriver();
         }
         else if(browserName.equalsIgnoreCase("firefox")) {
-             WebDriverManager.firefoxdriver().setup();
-             
-             // Firefox ke liye Headless mode add kiya gaya hai
-             FirefoxOptions firefoxOptions = new FirefoxOptions();
-             firefoxOptions.addArguments("--headless");
-             driver = new FirefoxDriver(firefoxOptions);
-        }
+            
+            
+            FirefoxOptions firefoxOptions = new FirefoxOptions();
+            firefoxOptions.addArguments("--headless");
+            
+            // 1. Agar path command line se aaye toh wo use karein, nahi toh default standard path
+            String firefoxPath = System.getProperty("firefoxPath", "C:\\Program Files\\Mozilla Firefox\\firefox.exe");
+            
+            // 2. Explicitly set Firefox binary path
+            firefoxOptions.setBinary(firefoxPath);
+            
+            driver = new FirefoxDriver(firefoxOptions);
+       }
         else {
             System.out.println("Invalid browser");
             return; // Agar invalid browser hai toh aage badhne ka koi fayda nahi
