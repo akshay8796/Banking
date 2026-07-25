@@ -12,6 +12,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions; // Yahan import add kiya hai
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Parameters;
@@ -25,8 +26,8 @@ public class BaseClassTest {
     @Parameters({"browser"})
     @BeforeClass()
     public void setup(String br) throws IOException { // @Parameters se aayi value yahan catch hoti hai
-    	// 1. Maven surefire plugin se 'configFilePath' system property uthayein
-    	String configFilePath = System.getProperty("configFilePath", "./src/test/resources/qa.properties");
+        // 1. Maven surefire plugin se 'configFilePath' system property uthayein
+        String configFilePath = System.getProperty("configFilePath", "./src/test/resources/qa.properties");
         // Loading config.properties file
         FileReader file = new FileReader(configFilePath);
         p = new Properties();
@@ -47,7 +48,11 @@ public class BaseClassTest {
         }
         else if(browserName.equalsIgnoreCase("firefox")) {
              WebDriverManager.firefoxdriver().setup();
-             driver = new FirefoxDriver();
+             
+             // Firefox ke liye Headless mode add kiya gaya hai
+             FirefoxOptions firefoxOptions = new FirefoxOptions();
+             firefoxOptions.addArguments("--headless");
+             driver = new FirefoxDriver(firefoxOptions);
         }
         else {
             System.out.println("Invalid browser");
