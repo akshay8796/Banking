@@ -15,7 +15,8 @@ pipeline {
 
         stage('Run Selenium Tests') {
             steps {
-                sh "mvn clean test -Denv=${params.ENVIRONMENT} -Dbrowser=${params.BROWSER}"
+                // Windows ke liye 'sh' ki jagah 'bat' use karein
+                bat "mvn clean test -Denv=${params.ENVIRONMENT} -Dbrowser=${params.BROWSER}"
             }
         }
     }
