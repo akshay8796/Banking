@@ -5,6 +5,7 @@
     <parameter name="browser" value="chrome"/>
     <classes>
       <class name="testCases.TransferFundsTest"/>
+       <class name="testCases.LoginTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
