@@ -133,3 +133,200 @@
 2026-07-25 20:35:10 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
 2026-07-25 20:35:10 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
 2026-07-25 20:35:10 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 22:51:30 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 22:51:32 INFO  HomePage - BasePage initialized successfully
+2026-07-25 22:51:41 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 22:51:41 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 22:51:41 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 22:51:41 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 22:51:41 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 22:51:41 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 22:51:42 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 22:51:42 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 22:51:42 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 22:51:42 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 22:51:42 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 22:51:43 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 22:51:43 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 22:51:54 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 22:54:55 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 22:54:58 INFO  HomePage - BasePage initialized successfully
+2026-07-25 22:55:06 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 22:55:06 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 22:55:06 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 22:55:07 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 22:55:07 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 22:55:07 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 22:55:07 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 22:55:07 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 22:55:08 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 22:55:08 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 22:55:08 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 22:55:09 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 22:55:09 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 22:55:18 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 22:57:51 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 22:57:54 INFO  HomePage - BasePage initialized successfully
+2026-07-25 22:58:03 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 22:58:03 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 22:58:03 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 22:58:04 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 22:58:04 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 22:58:04 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 22:58:04 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 22:58:04 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 22:58:04 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 22:58:05 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 22:58:05 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 22:58:05 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 22:58:05 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 22:58:05 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 22:58:05 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 22:58:05 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 22:58:06 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 22:58:06 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 22:58:06 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 22:58:16 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:08:31 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:08:35 INFO  HomePage - BasePage initialized successfully
+2026-07-25 23:08:43 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 23:08:43 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 23:08:43 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 23:08:44 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 23:08:44 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 23:08:44 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 23:08:44 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 23:08:44 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 23:08:45 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 23:08:45 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 23:08:45 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 23:08:45 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 23:08:45 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 23:08:45 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 23:08:45 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 23:08:45 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 23:08:45 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 23:08:46 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 23:08:46 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 23:10:37 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:10:40 INFO  HomePage - BasePage initialized successfully
+2026-07-25 23:10:48 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 23:10:49 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 23:10:49 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 23:10:49 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 23:10:49 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 23:10:49 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 23:10:49 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 23:10:49 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 23:10:50 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 23:10:50 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 23:10:50 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 23:10:50 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 23:10:50 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 23:10:51 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 23:10:51 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 23:10:51 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 23:10:51 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 23:10:51 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 23:10:51 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 23:11:01 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:15:05 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:15:08 INFO  HomePage - BasePage initialized successfully
+2026-07-25 23:15:17 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 23:15:17 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 23:15:17 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 23:15:18 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 23:15:18 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 23:15:18 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 23:15:18 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 23:15:18 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 23:15:18 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 23:15:19 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 23:15:19 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 23:15:19 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 23:15:19 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 23:15:19 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 23:15:20 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 23:15:20 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 23:15:20 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 23:15:20 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 23:15:20 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 23:15:30 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:18:54 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:18:56 INFO  HomePage - BasePage initialized successfully
+2026-07-25 23:19:05 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 23:19:05 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 23:19:05 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 23:19:05 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 23:19:05 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 23:19:05 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 23:19:05 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 23:19:05 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 23:19:06 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 23:19:06 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 23:19:06 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 23:19:06 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 23:19:07 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 23:19:16 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:26:09 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:26:12 INFO  HomePage - BasePage initialized successfully
+2026-07-25 23:26:20 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 23:26:21 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 23:26:21 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 23:26:21 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 23:26:21 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 23:26:21 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 23:26:21 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 23:26:21 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 23:26:22 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 23:26:22 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 23:26:22 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 23:26:23 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 23:26:23 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 23:26:34 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:37:05 INFO  LoginPage - BasePage initialized successfully
+2026-07-25 23:37:07 INFO  HomePage - BasePage initialized successfully
+2026-07-25 23:37:15 INFO  HomePage - Fetched Account Number: 1234567890
+2026-07-25 23:37:16 INFO  HomePage - Fetched Account Holder: Testers Talk User
+2026-07-25 23:37:16 INFO  HomePage - Selecting Account Type: Savings Account
+2026-07-25 23:37:16 INFO  HomePage - Raw Account Balance fetched: 10,000.00
+2026-07-25 23:37:16 INFO  HomePage - Converted Account Balance to Integer: 10000
+2026-07-25 23:37:16 INFO  HomePage - Clicking on 'Quick Transactions' menu
+2026-07-25 23:37:16 INFO  QuickTransactionPage - BasePage initialized successfully
+2026-07-25 23:37:16 INFO  QuickTransactionPage - Selecting Transaction Type: Transfer
+2026-07-25 23:37:17 INFO  QuickTransactionPage - Entering Transfer To Account: 451789236123
+2026-07-25 23:37:17 INFO  QuickTransactionPage - Entering amount: 5000
+2026-07-25 23:37:18 INFO  QuickTransactionPage - Entering description: transfer
+2026-07-25 23:37:18 INFO  QuickTransactionPage - Clicking on Submit button
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - BasePage initialized successfully
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - Confirmation Page - Transaction Type: Transfer
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - Confirmation Page - Transfer To Account: 451789236123
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - Confirmation Page - Amount: 5000
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - Confirmation Page - Description: transfer
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - Confirmation Page - Current Balance: 10000
+2026-07-25 23:37:18 INFO  TransactionConfirmationPage - Confirmation Page - New Balance: 5000
+2026-07-25 23:37:30 INFO  LoginPage - BasePage initialized successfully

@@ -10,7 +10,7 @@ import utilities.ExcelUtility;
 
 public class LoginTest extends BaseClassTest {
 
-    @Test
+	@Test(description = "BANK_LOGIN_01: Verify successful login with valid user credentials")
     public void testLoginFlow() throws IOException {
     	String path = System.getProperty("user.dir") + "/testData/banking.xlsx";
     	ExcelUtility xlutil = new ExcelUtility(path);

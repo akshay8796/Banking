@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-25T14:38:00 IST" name="Suite" finished-at="2026-07-25T14:38:42 IST" duration-ms="42566">
+  <suite started-at="2026-07-25T23:36:50 IST" name="Suite" finished-at="2026-07-25T23:37:38 IST" duration-ms="47272">
     <groups>
     </groups>
-    <test started-at="2026-07-25T14:38:00 IST" name="transaction" finished-at="2026-07-25T14:38:42 IST" duration-ms="42566">
+    <test started-at="2026-07-25T23:36:50 IST" name="transaction" finished-at="2026-07-25T23:37:38 IST" duration-ms="47272">
       <class name="testCases.TransferFundsTest">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TransferFundsTest@229f66ed]" started-at="2026-07-25T14:38:00 IST" name="setup" finished-at="2026-07-25T14:38:17 IST" duration-ms="17294" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TransferFundsTest@139982de]" started-at="2026-07-25T23:36:51 IST" name="setup" finished-at="2026-07-25T23:37:02 IST" duration-ms="11298" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,15 +18,36 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testTransferTransactionFlow()[pri:0, instance:testCases.TransferFundsTest@229f66ed]" started-at="2026-07-25T14:38:17 IST" name="testTransferTransactionFlow" finished-at="2026-07-25T14:38:39 IST" duration-ms="22036" status="PASS">
+        <test-method signature="testTransferTransactionFlow()[pri:0, instance:testCases.TransferFundsTest@139982de]" started-at="2026-07-25T23:37:02 IST" name="testTransferTransactionFlow" description="BANK_10: Verify Transfer Funds Transaction Flow" finished-at="2026-07-25T23:37:18 IST" duration-ms="16134" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testTransferTransactionFlow -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TransferFundsTest@229f66ed]" started-at="2026-07-25T14:38:39 IST" name="tearDown" finished-at="2026-07-25T14:38:42 IST" duration-ms="3107" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TransferFundsTest@139982de]" started-at="2026-07-25T23:37:18 IST" name="tearDown" finished-at="2026-07-25T23:37:19 IST" duration-ms="601" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TransferFundsTest -->
+      <class name="testCases.LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.LoginTest@477b4cdf]" started-at="2026-07-25T23:37:19 IST" name="setup" finished-at="2026-07-25T23:37:30 IST" duration-ms="10852" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginFlow()[pri:0, instance:testCases.LoginTest@477b4cdf]" started-at="2026-07-25T23:37:30 IST" name="testLoginFlow" description="BANK_LOGIN_01: Verify successful login with valid user credentials" finished-at="2026-07-25T23:37:37 IST" duration-ms="7296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.LoginTest@477b4cdf]" started-at="2026-07-25T23:37:37 IST" name="tearDown" finished-at="2026-07-25T23:37:38 IST" duration-ms="742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.LoginTest -->
     </test> <!-- transaction -->
   </suite> <!-- Suite -->
 </testng-results>

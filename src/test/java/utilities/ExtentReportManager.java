@@ -1,7 +1,11 @@
 package utilities;
 
+import java.awt.Desktop;
+import java.io.File;
+import java.io.IOException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
+import java.util.List;
 
 import org.testng.ITestContext;
 import org.testng.ITestListener;
@@ -13,86 +17,117 @@ import com.aventstack.extentreports.Status;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 
-import testCases.BaseClassTest; // Aapka BaseClass import karein
+import testCases.BaseClassTest;
 
 public class ExtentReportManager implements ITestListener {
-    
+
     public ExtentSparkReporter sparkReporter;
     public ExtentReports extent;
     public ExtentTest test;
 
+    String repName;
+
     @Override
     public void onStart(ITestContext testContext) {
-        // 1. Report File Name Setup with Timestamp
         String timeStamp = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date());
-        String repName = "Test-Report-" + timeStamp + ".html";
-        String reportPath = System.getProperty("user.dir") + "\\reports\\" + repName;
+        repName = "Test-Report-" + timeStamp + ".html";
 
-        // 2. Extent Spark Reporter Setup
-        sparkReporter = new ExtentSparkReporter(reportPath);
-        sparkReporter.config().setDocumentTitle("Banking Application Automation Report");
-        sparkReporter.config().setReportName("Functional Testing Execution");
+        // OS Cross-platform path handling (Linux/CI/CD + Windows)
+        String reportsDirPath = System.getProperty("user.dir") + "/reports";
+        File reportsDir = new File(reportsDirPath);
+        if (!reportsDir.exists()) {
+            reportsDir.mkdirs();
+        }
+
+        sparkReporter = new ExtentSparkReporter(reportsDirPath + "/" + repName);
+        sparkReporter.config().setDocumentTitle("opencart Automation Report");
+        sparkReporter.config().setReportName("opencart Functional Testing");
         sparkReporter.config().setTheme(Theme.DARK);
 
-        // 3. ExtentReports Object & Dynamic System Information
         extent = new ExtentReports();
         extent.attachReporter(sparkReporter);
 
-        // Command line / Jenkins se dynamic read karega (-Denv=DEV / -Dbrowser=firefox)
-        String environment = System.getProperty("env", "QA").toUpperCase(); 
-        String browser = System.getProperty("browser", "chrome").toUpperCase();
-
-        extent.setSystemInfo("Application", "Banking App");
-        extent.setSystemInfo("Environment", environment);
-        extent.setSystemInfo("Browser", browser);
+        extent.setSystemInfo("Application", "opencart");
+        extent.setSystemInfo("Module", "Admin");
+        extent.setSystemInfo("Sub Module", "Customers");
         extent.setSystemInfo("User Name", System.getProperty("user.name"));
-        extent.setSystemInfo("OS", System.getProperty("os.name"));
+        extent.setSystemInfo("Environment", "QA");
+
+        String os = testContext.getCurrentXmlTest().getParameter("os");
+        if (os != null) extent.setSystemInfo("Operating System", os);
+
+        String browser = testContext.getCurrentXmlTest().getParameter("browser");
+        if (browser != null) extent.setSystemInfo("Browser", browser);
+
+        List<String> includedGroups = testContext.getCurrentXmlTest().getIncludedGroups();
+        if (!includedGroups.isEmpty()) {
+            extent.setSystemInfo("Groups", includedGroups.toString());
+        }
+    }
+
+    /**
+     * Helper method to fetch description from @Test annotation.
+     * Output Format: ClassName - BANK_TC_101: Test Description
+     */
+    private String getTestName(ITestResult result) {
+        String description = result.getMethod().getDescription();
+        String className = result.getTestClass().getRealClass().getSimpleName();
+
+        if (description != null && !description.trim().isEmpty()) {
+            return className + " - " + description.trim();
+        }
+        // Fallback to full Class Name if description is missing
+        return result.getTestClass().getName();
     }
 
     @Override
     public void onTestSuccess(ITestResult result) {
-        // Description hai toh wo show hoga (e.g. "bank10"), warna Test Method ka naam
-        String testName = (result.getMethod().getDescription() != null) 
-                            ? result.getMethod().getDescription() 
-                            : result.getName();
-
-        test = extent.createTest(testName);
-        test.log(Status.PASS, "Test Case Passed: " + result.getName());
+        test = extent.createTest(getTestName(result));
+        test.assignCategory(result.getMethod().getGroups());
+        test.log(Status.PASS, result.getName() + " got successfully executed");
     }
 
     @Override
     public void onTestFailure(ITestResult result) {
-        String testName = (result.getMethod().getDescription() != null) 
-                            ? result.getMethod().getDescription() 
-                            : result.getName();
+        test = extent.createTest(getTestName(result));
+        test.assignCategory(result.getMethod().getGroups());
 
-        test = extent.createTest(testName);
-        test.log(Status.FAIL, "Test Case Failed: " + result.getName());
-        test.log(Status.INFO, "Failure Reason: " + result.getThrowable().getMessage());
+        test.log(Status.FAIL, result.getName() + " got failed");
+        test.log(Status.INFO, result.getThrowable().getMessage());
 
-        // Dynamic Screenshot Capture & Attachment
         try {
-            String imgPath = BaseClass.captureScreen(result.getName());
+            // Get current active running test instance to capture screenshot
+            BaseClassTest baseTest = (BaseClassTest) result.getInstance();
+            String imgPath = baseTest.captureScreen(result.getName());
             test.addScreenCaptureFromPath(imgPath);
         } catch (Exception e) {
-            System.out.println("Screenshot attach karne mein fail hua: " + e.getMessage());
+            System.out.println("Screenshot capture failed: " + e.getMessage());
         }
     }
 
     @Override
     public void onTestSkipped(ITestResult result) {
-        String testName = (result.getMethod().getDescription() != null) 
-                            ? result.getMethod().getDescription() 
-                            : result.getName();
-
-        test = extent.createTest(testName);
-        test.log(Status.SKIP, "Test Case Skipped: " + result.getName());
-        test.log(Status.INFO, result.getThrowable().getMessage());
+        test = extent.createTest(getTestName(result));
+        test.assignCategory(result.getMethod().getGroups());
+        test.log(Status.SKIP, result.getName() + " got skipped");
+        if (result.getThrowable() != null) {
+            test.log(Status.INFO, result.getThrowable().getMessage());
+        }
     }
 
     @Override
     public void onFinish(ITestContext testContext) {
-        // Report compile karna (Jenkins safe, no Desktop.browse GUI call)
         extent.flush();
+
+        String pathOfExtentReport = System.getProperty("user.dir") + "/reports/" + repName;
+        File extentReport = new File(pathOfExtentReport);
+
+        try {
+            if (Desktop.isDesktopSupported()) {
+                Desktop.getDesktop().browse(extentReport.toURI());
+            }
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 }

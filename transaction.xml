@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Suite">
+<!-- Listeners Configuration -->
+    <listeners>
+        <!-- Apni Listener Class ka full path (package_name.Class_Name) yahan dein -->
+        <listener class-name="utilities.ExtentReportManager" />
+    </listeners>
   <test thread-count="5" name="transaction">
     <parameter name="browser" value="chrome"/>
     <classes>
